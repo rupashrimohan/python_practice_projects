@@ -27,4 +27,4 @@ To run the scripts in this repository, you will need:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/rupashrimohan/python-practice-projects.git```
+   git clone https://github.com/rupashrimohan/python-practice-projects.git
