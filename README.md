@@ -27,4 +27,15 @@ To run the scripts in this repository, you will need:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/rupashrimohan/python-practice-projects.git
+   git clone https://github.com/rupashrimohan/python_practice_projects.git
+   ```
+2. Create and activate a virtual environment:
+```
+python3 -m venv .venv
+source .venv/bin/activate   
+# On Windows: .venv\Scripts\activate   
+```
+3. Install dependencies:
+```
+pip install -r requirements.txt
+```
